@@ -10,8 +10,9 @@
 
 ### 🙋‍♀️ Hey, I'm Bhumi!
 
-A **Mechanical Engineering student** with a deep passion for software development and AI. I believe the best engineers understand both *how things work* and *how to build tools* — so I'm doing both.
+A **Mechanical Engineering student** at **SVKM's Dwarkadas J. Sanghvi College of Engineering** with a deep passion for software development and AI. I believe the best engineers understand both *how things work* and *how to build tools* — so I'm doing both.
 
+- 🎓 Studying **Mechanical Engineering** @ DJSCE, Mumbai
 - 🔭 Currently building an **Algorithmic Trading Backtester** in Python
 - 🌱 Actively learning **AI/ML, Data Science & Quant Finance**
 - 💡 Love projects at the intersection of **data + real-world impact**
